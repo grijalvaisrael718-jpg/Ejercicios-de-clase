@@ -5,7 +5,6 @@ public class FibonacciNoRecursivo {
 
     public static void main(String[] args) {
         Scanner t = new Scanner(System.in);
-
         System.out.println("Ingresa la posicion de fibonacci que deseas: ");
         int pos = t.nextInt();
         if (pos >= 0) {
